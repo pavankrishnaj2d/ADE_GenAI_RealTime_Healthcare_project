@@ -4,10 +4,12 @@ README.md
 adf/README.md
 adf/dataset/ds_raw_binary.json
 adf/dataset/ds_source_binary.json
+adf/factory/RHC-dev-df.json
 adf/linkedService/ls_adls.json
 adf/linkedService/ls_databricks.json
 adf/linkedService/ls_keyvault.json
 adf/pipeline/pl_healthcare_end_to_end.json
+adf/publish_config.json
 databricks/00_config.py
 databricks/01_bronze_ingest.py
 databricks/01_control_and_ingest.py
@@ -25,6 +27,11 @@ docs/END_TO_END_RUNBOOK.md
 genai/app.py
 genai/requirements.txt
 genai/text_to_sql.py
+information-retrieval-system/app.py
+information-retrieval-system/requirements.txt
+information-retrieval-system/setup.py
+information-retrieval-system/src/__init__.py
+information-retrieval-system/src/helper.py
 powerbi/dax_measures.dax
 project_config.json
 scripts/validate_project.py
