@@ -1,6 +1,6 @@
 import streamlit as st
 
-from src.helper import (
+from RAG_Application.src.helper import (
     get_pdf_text,
     get_text_chunks,
     get_vector_store,
