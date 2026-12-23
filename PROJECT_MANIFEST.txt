@@ -27,11 +27,11 @@ docs/END_TO_END_RUNBOOK.md
 genai/app.py
 genai/requirements.txt
 genai/text_to_sql.py
-information-retrieval-system/app.py
-information-retrieval-system/requirements.txt
-information-retrieval-system/setup.py
-information-retrieval-system/src/__init__.py
-information-retrieval-system/src/helper.py
+RAG_Application/Rag_app.py
+RAG_Application/requirements.txt
+RAG_Application/setup.py
+RAG_Application/src/__init__.py
+RAG_Application/src/helper.py
 powerbi/dax_measures.dax
 project_config.json
 scripts/validate_project.py
