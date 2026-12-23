@@ -282,6 +282,32 @@ genai/
 
 The GenAI app uses Synapse serverless SQL in the original design. Treat that as an optional downstream layer after Gold is stable.
 
+## PDF Information Retrieval app
+
+`RAG_Application/` contains a Streamlit app for asking questions
+about uploaded PDF documents. It uses Hugging Face embeddings and FAISS for
+retrieval, with Google Gemini to generate answers from the retrieved context.
+
+From the repository root, set up and run the app:
+
+```powershell
+cd RAG_Application
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+Create an `.env` file in `RAG_Application/` with your Google API
+key, then start the app:
+
+```text
+GOOGLE_API_KEY=your_api_key
+```
+
+```powershell
+streamlit run Rag_app.py
+```
+
 ## Recommended implementation order
 
 ```text

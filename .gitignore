@@ -8,6 +8,12 @@ venv/
 # Databricks / local
 .databricks/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+build/
+dist/
+*.egg-info/
 
 # IDE
 .vscode/
@@ -18,6 +24,7 @@ venv/
 *.key
 secrets.json
 .env.*
+.streamlit/secrets.toml
 
 # OS
 .DS_Store
